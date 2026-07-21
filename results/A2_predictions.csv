@@ -1,0 +1,21 @@
+Image,True Label,Predicted Label,Correct
+Digit 1,0,3,False
+Digit 2,1,1,True
+Digit 3,2,1,False
+Digit 4,3,5,False
+Digit 5,4,1,False
+Digit 6,5,5,True
+Digit 7,6,2,False
+Digit 8,7,3,False
+Digit 9,8,5,False
+Digit 10,9,3,False
+Digit 11,0,3,False
+Digit 12,1,5,False
+Digit 13,2,5,False
+Digit 14,3,3,True
+Digit 15,4,4,True
+Digit 16,5,5,True
+Digit 17,6,6,True
+Digit 18,7,8,False
+Digit 19,8,5,False
+Digit 20,9,3,False
